@@ -56,7 +56,8 @@ quickfix-sepm-case-study/
 │   ├── 03-Project-Plan.md                      # 3-level WBS, AON Critical Path (20w), Gantt & payments
 │   ├── 04-Week10-Status.md                     # Outcome vs. activity audit, EVM & M3 recovery controls
 │   ├── 05-QA-Test-Plan.md                      # BVA, ECP, Decision Table, 20-defect log, Density & DRE
-│   └── 06-Risk-Register.md                     # P×I Matrix, Issue Log, Top-3 RMMM, Closure & Lessons
+│   ├── 06-Risk-Register.md                     # P×I Matrix, Issue Log, Top-3 RMMM, Closure & Lessons
+│   └── SEPM_Zero_to_Pro_Guide.md               # Complete Zero-to-Pro study handbook + Top 25 Viva Q&A
 └── diagrams/                                   # 10 Navy Blue & White 400-DPI PNG + vector SVG diagrams
     ├── 01_use_case_diagram.{png,svg}
     ├── 02_class_diagram.{png,svg}
@@ -98,8 +99,9 @@ quickfix-sepm-case-study/
 
 ---
 
-## Direct Links to Deliverables
+## Direct Links to Deliverables & Study Guide
 * [Full Consolidated PDF Report (Navy Blue & White)](QuickFix_SEPM_CaseStudy62_PrinceSingh.pdf)
+* [**SEPM Zero-to-Pro Study & Viva Guide (Modules 1–8 + Top 25 Viva Q&A)**](docs/SEPM_Zero_to_Pro_Guide.md)
 * [Deliverable 1 — IEEE 830 Software Requirements Specification (SRS)](docs/01-SRS.md)
 * [Deliverable 2 — Software Design & UML Package](docs/02-UML-Design.md)
 * [Deliverable 3 — Project Plan, Critical Path & Milestone Schedule](docs/03-Project-Plan.md)
