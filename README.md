@@ -1,8 +1,8 @@
 # QuickFix — Home Services Booking Marketplace (SEPM Case Study No. 62)
 
-[![Report Format](https://img.shields.io/badge/PDF_Report-Monochrome_Academic-000000?style=flat-square)](QuickFix_SEPM_CaseStudy62_PrinceSingh.pdf)
-[![Course](https://img.shields.io/badge/SEPM-B.Tech_CSE_2025--29_Sem_III-333333?style=flat-square)](docs/01-SRS.md)
-[![University](https://img.shields.io/badge/ITM_Skills_University-Navi_Mumbai-555555?style=flat-square)](docs/03-Project-Plan.md)
+[![Report Format](https://img.shields.io/badge/PDF_Report-Navy_Blue_Academic-0F2C59?style=flat-square)](QuickFix_SEPM_CaseStudy62_PrinceSingh.pdf)
+[![Course](https://img.shields.io/badge/SEPM-B.Tech_CSE_2025--29_Sem_III-1E3A8A?style=flat-square)](docs/01-SRS.md)
+[![University](https://img.shields.io/badge/ITM_Skills_University-Navi_Mumbai-2563EB?style=flat-square)](docs/03-Project-Plan.md)
 
 **Student:** Prince Singh | **Roll Number:** `150096725168` | **GitHub:** [`@PRINCE7021`](https://github.com/PRINCE7021)  
 **Subject:** Software Engineering & Project Management (B.Tech CSE 2025–29, Semester III)  
@@ -48,7 +48,7 @@ The owner plans to launch three integrated software surfaces (**Customer App**, 
 
 ```text
 quickfix-sepm-case-study/
-├── QuickFix_SEPM_CaseStudy62_PrinceSingh.pdf   # Consolidated strictly monochrome PDF report
+├── QuickFix_SEPM_CaseStudy62_PrinceSingh.pdf   # Consolidated Navy Blue & White PDF report
 ├── README.md                                   # Portfolio overview & executive dashboard
 ├── docs/
 │   ├── 01-SRS.md                               # IEEE 830 SRS, 11 FRs, 6 quantitative NFRs, MoSCoW, RTM
@@ -57,7 +57,7 @@ quickfix-sepm-case-study/
 │   ├── 04-Week10-Status.md                     # Outcome vs. activity audit, EVM & M3 recovery controls
 │   ├── 05-QA-Test-Plan.md                      # BVA, ECP, Decision Table, 20-defect log, Density & DRE
 │   └── 06-Risk-Register.md                     # P×I Matrix, Issue Log, Top-3 RMMM, Closure & Lessons
-└── diagrams/                                   # 10 monochrome 300-DPI PNG + vector SVG diagrams
+└── diagrams/                                   # 10 Navy Blue & White 400-DPI PNG + vector SVG diagrams
     ├── 01_use_case_diagram.{png,svg}
     ├── 02_class_diagram.{png,svg}
     ├── 03_sequence_diagram.{png,svg}
@@ -84,7 +84,7 @@ quickfix-sepm-case-study/
 |---|---|
 | ![Gantt Chart](diagrams/08_gantt_milestone_chart.png) | ![Week-10 Burnup](diagrams/09_week10_burnup_variance.png) |
 
-| Critical Path AON Network (`A→B→C→E→G→H→J→K = 20w`) | Monochrome Risk P×I Matrix & Ranking |
+| Critical Path AON Network (`A→B→C→E→G→H→J→K = 20w`) | Navy Blue Risk P×I Matrix & Ranking |
 |---|---|
 | ![Network Diagram](diagrams/07_network_critical_path.png) | ![Risk Matrix](diagrams/10_risk_pi_matrix.png) |
 
@@ -99,7 +99,7 @@ quickfix-sepm-case-study/
 ---
 
 ## Direct Links to Deliverables
-* [Full Consolidated Monochrome PDF Report](QuickFix_SEPM_CaseStudy62_PrinceSingh.pdf)
+* [Full Consolidated PDF Report (Navy Blue & White)](QuickFix_SEPM_CaseStudy62_PrinceSingh.pdf)
 * [Deliverable 1 — IEEE 830 Software Requirements Specification (SRS)](docs/01-SRS.md)
 * [Deliverable 2 — Software Design & UML Package](docs/02-UML-Design.md)
 * [Deliverable 3 — Project Plan, Critical Path & Milestone Schedule](docs/03-Project-Plan.md)

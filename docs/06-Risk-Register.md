@@ -10,7 +10,7 @@
 
 All four core project and vendor risks use the exact given Probabilities ($P \in [0, 1]$) and Impacts ($I \in [1, 10]$), ranked in descending order of **Risk Exposure ($E = P \times I$)**:
 
-![Monochrome Risk Probability Impact Matrix](../diagrams/10_risk_pi_matrix.png)
+![Navy Blue Risk Probability Impact Matrix](../diagrams/10_risk_pi_matrix.png)
 
 | Rank | Risk ID | Risk Statement | Prob ($P$) | Impact ($I$) | Exposure ($P \times I$) | Risk Owner | Response Strategy | Contractual Clause | Project Response |
 |---|---|---|---|---|---|---|---|---|---|
